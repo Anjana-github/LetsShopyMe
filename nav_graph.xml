@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    STEP 1: This is the navigation graph for our single Activity.
+    It declares all 3 destinations (Home, Detail, Cart) and the
+    actions (arrows) connecting them. NavHostFragment in MainActivity
+    reads this file to know what to show and how to move between
+    screens.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- STEP 2: Home is the start destination — shown first on launch. -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.letsshopyme.ui.home.HomeFragment"
+        android:label="Home">
+
+        <!-- STEP 3: Action from Home -> Product Detail. -->
+        <action
+            android:id="@+id/action_home_to_detail"
+            app:destination="@id/productDetailFragment" />
+
+        <!-- STEP 4: Action from Home -> Cart. -->
+        <action
+            android:id="@+id/action_home_to_cart"
+            app:destination="@id/cartFragment" />
+    </fragment>
+
+    <!-- STEP 5: Product Detail destination. -->
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.example.letsshopyme.ui.detail.ProductDetailFragment"
+        android:label="Product Detail" />
+
+    <!-- STEP 6: Cart destination. -->
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.letsshopyme.ui.cart.CartFragment"
+        android:label="Cart" />
+
+</navigation>

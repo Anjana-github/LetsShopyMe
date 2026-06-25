@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    STEP 1: A simple, round shopping-bag logo. The background circle
+    is light green; the bag itself is pink with a small green handle
+    loop on top — matching the app's pink + light-green brand colors.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- STEP 2: Light green round background. -->
+    <path
+        android:pathData="M54,4 C81.6,4 104,26.4 104,54 C104,81.6 81.6,104 54,104 C26.4,104 4,81.6 4,54 C4,26.4 26.4,4 54,4 Z"
+        android:fillColor="#DCEDC8" />
+
+    <!-- STEP 3: Bag handle (small green loop). -->
+    <path
+        android:pathData="M44,38 L44,30 C44,24.5 48.5,20 54,20 C59.5,20 64,24.5 64,30 L64,38"
+        android:strokeColor="#689F38"
+        android:strokeWidth="4"
+        android:fillColor="#00000000" />
+
+    <!-- STEP 4: Pink shopping bag body. -->
+    <path
+        android:pathData="M36,38 L72,38 L69,82 C69,85.3 66.3,88 63,88 L45,88 C41.7,88 39,85.3 39,82 Z"
+        android:fillColor="#E91E63" />
+
+</vector>
